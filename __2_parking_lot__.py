@@ -1,0 +1,2 @@
+
+matrica_mashin2 = [[None, None, 'TOY', 'BMW', 'BMW', 'TES', 'KIA', None], ['TES', 'TES', 'TES', 'HYU', 'KIA', 'TOY', None, 'KIA'], ['TOY', 'BMW', None, 'BMW', 'HYU', 'KIA', 'TOY', 'TOY'], ['TOY', 'KIA', None, None, 'KIA', 'KIA', 'TOY', 'KIA'], [None, 'BMW', 'KIA', None, 'HYU', 'TOY', 'BMW', 'TOY'], ['KIA', 'KIA', 'TES', 'TES', 'TES', 'HYU', 'TOY', 'BMW'], ['HYU', 'TOY', None, 'HYU', 'HYU', 'TES', 'HYU', 'BMW'], [None, 'HYU', 'TES', 'KIA', 'BMW', 'BMW', None, 'HYU'], [None, 'BMW', 'HYU', 'KIA', None, 'KIA', None, None], ['HYU', 'TES', 'HYU', 'KIA', 'TOY', None, None, 'TES']]
